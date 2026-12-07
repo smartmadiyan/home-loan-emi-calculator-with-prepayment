@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home Loan EMI Calculator with Prepayment: How Extra Payments Shrink Your Mortgage</title>
+  <meta name="description" content="Learn how a home loan EMI calculator with prepayment helps you cut years off your loan tenure and save lakhs in interest with smart part-prepayments.">
+  <meta name="robots" content="index, follow">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Home Loan EMI Calculator with Prepayment: How Extra Payments Shrink Your Mortgage">
+  <meta property="og:description" content="See how small, consistent part-prepayments reduce your principal faster and save lakhs in home loan interest.">
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #1e293b;
+      --muted: #475569;
+      --accent: #0f766e;
+      --accent-dark: #115e59;
+      --accent-soft: #f0fdfa;
+      --border: #e2e8f0;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .site-header {
+      background-color: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 16px 20px;
+    }
+
+    .header-inner {
+      max-width: 780px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .brand {
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    .header-cta {
+      display: inline-block;
+      background-color: var(--accent);
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 600;
+      padding: 8px 16px;
+      border-radius: 6px;
+      transition: background-color 0.2s ease;
+    }
+
+    .header-cta:hover,
+    .header-cta:focus {
+      background-color: var(--accent-dark);
+    }
+
+    main {
+      max-width: 780px;
+      margin: 28px auto 48px;
+      padding: 0 16px;
+    }
+
+    article {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 36px 32px;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+    }
+
+    h1 {
+      font-size: 2rem;
+      line-height: 1.25;
+      margin-top: 0;
+      margin-bottom: 18px;
+      color: #0f172a;
+      letter-spacing: -0.02em;
+    }
+
+    h2 {
+      font-size: 1.4rem;
+      line-height: 1.35;
+      margin-top: 34px;
+      margin-bottom: 14px;
+      color: #0f172a;
+      border-left: 4px solid var(--accent);
+      padding-left: 12px;
+    }
+
+    h3 {
+      font-size: 1.15rem;
+      line-height: 1.4;
+      margin-top: 24px;
+      margin-bottom: 10px;
+      color: #0f172a;
+    }
+
+    p {
+      margin-top: 0;
+      margin-bottom: 16px;
+      color: var(--text);
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      font-weight: 600;
+    }
+
+    a:hover,
+    a:focus {
+      color: var(--accent-dark);
+    }
+
+    ul, ol {
+      margin-top: 0;
+      margin-bottom: 18px;
+      padding-left: 22px;
+    }
+
+    li {
+      margin-bottom: 10px;
+    }
+
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      margin: 22px 0;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 480px;
+      font-size: 0.95rem;
+    }
+
+    thead {
+      background-color: #f1f5f9;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 12px 16px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    th {
+      font-weight: 700;
+      color: #0f172a;
+    }
+
+    tbody tr:last-child td {
+      border-bottom: none;
+    }
+
+    tbody tr:nth-child(even) {
+      background-color: #fafbfc;
+    }
+
+    .cta-box {
+      margin-top: 32px;
+      padding: 24px;
+      background-color: var(--accent-soft);
+      border: 1px solid #99f6e4;
+      border-radius: 10px;
+    }
+
+    .cta-box h2 {
+      margin-top: 0;
+      border-left: none;
+      padding-left: 0;
+      font-size: 1.3rem;
+    }
+
+    .cta-button {
+      display: inline-block;
+      margin-top: 8px;
+      background-color: var(--accent);
+      color: #ffffff;
+      text-decoration: none;
+      padding: 12px 22px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 1rem;
+      transition: background-color 0.2s ease;
+    }
+
+    .cta-button:hover,
+    .cta-button:focus {
+      background-color: var(--accent-dark);
+      color: #ffffff;
+    }
+
+    footer {
+      max-width: 780px;
+      margin: 0 auto 36px;
+      padding: 0 16px;
+      text-align: center;
+      font-size: 0.875rem;
+      color: var(--muted);
+    }
+
+    @media (max-width: 600px) {
+      article {
+        padding: 24px 18px;
+        border-radius: 10px;
+      }
+
+      h1 {
+        font-size: 1.6rem;
+      }
+
+      h2 {
+        font-size: 1.25rem;
+      }
+
+      .cta-box {
+        padding: 18px;
+      }
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Home Loan EMI Calculator with Prepayment: How Extra Payments Shrink Your Mortgage",
+    "description": "Learn how a home loan EMI calculator with prepayment helps you cut years off your loan tenure and save lakhs in interest with smart part-prepayments.",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://homepaymentcalculator.blogspot.com"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Home Payment Calculator",
+      "url": "https://homepaymentcalculator.blogspot.com"
+    }
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="https://homepaymentcalculator.blogspot.com">Home Payment Calculator</a>
+      <a class="header-cta" href="https://homepaymentcalculator.blogspot.com">Open Free Calculator</a>
+    </div>
+  </header>
+
+  <main>
+    <article>
+      <h1>Home Loan EMI Calculator with Prepayment: How Extra Payments Shrink Your Mortgage</h1>
+
+      <p>Most people sign their home loan papers after checking just one number: the monthly EMI. If it fits the monthly budget, it feels like a good deal.</p>
+
+      <p>The real shock usually comes a few years later when you look at your annual loan statement. You realize that after paying thousands every month, your actual loan balance has barely moved.</p>
+
+      <p>That is where a <a href="https://homepaymentcalculator.blogspot.com">home loan emi calculator with prepayment</a> changes the whole picture. Instead of just telling you what you owe every month, it shows you how small, occasional extra payments can knock years off your loan and save you lakhs in interest.</p>
+
+      <h2>Why Standard EMI Calculators Only Tell Half the Story</h2>
+
+      <p>Home loans are built on something called an amortization schedule. In plain English, the bank takes most of its interest upfront during the early years of your loan.</p>
+
+      <p>Take a typical &#8377;50 lakh home loan at an 8.5% interest rate for 20 years. Your monthly EMI comes to roughly &#8377;43,391. Over 20 years, you end up paying around &#8377;1.04 crore in total. That means you pay <strong>&#8377;54.14 lakh in interest alone</strong>&mdash;more than the amount you actually borrowed.</p>
+
+      <p>In the first year of that loan, almost 80% of every EMI goes straight toward interest. Only a tiny slice reduces your actual principal. A basic calculator hides how painful that slow start is, while a prepayment calculator lets you see how to break out of it.</p>
+
+      <h2>How Part-Prepayments Actually Work</h2>
+
+      <p>Every time you make a part-prepayment, 100% of that extra money goes directly toward reducing your principal balance. None of it goes to interest.</p>
+
+      <p>Once your principal drops, the bank calculates next month's interest on a smaller amount. That creates a snowball effect. More of your regular EMI starts chipping away at the principal, and less goes to the bank's pocket.</p>
+
+      <h3>Reducing Tenure vs. Lowering Your EMI</h3>
+
+      <p>After you make a prepayment, your lender will usually give you two options:</p>
+
+      <ol>
+        <li><strong>Keep the same EMI and reduce the loan tenure.</strong></li>
+        <li><strong>Keep the same tenure and lower your monthly EMI.</strong></li>
+      </ol>
+
+      <p>Unless your monthly cash flow is genuinely tight, <strong>always choose tenure reduction</strong>. Lowering your EMI by &#8377;2,000 feels nice this month, but cutting two or three years off the end of your loan saves you a massive amount of total interest.</p>
+
+      <h2>What One Extra Payment Actually Saves You</h2>
+
+      <p>You do not need a huge windfall to make a dent. Consistency beats size. Here is a rough look at how prepayments affect that same &#8377;50 lakh loan (8.5% interest, 20-year tenure):</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Strategy</th>
+              <th>Approximate Interest Paid</th>
+              <th>Time Saved</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Regular EMI Only</strong></td>
+              <td>&#8377;54.14 lakh</td>
+              <td>0 months</td>
+            </tr>
+            <tr>
+              <td><strong>1 Extra EMI Every Year</strong></td>
+              <td>~&#8377;43.5 lakh</td>
+              <td>~3 years</td>
+            </tr>
+            <tr>
+              <td><strong>&#8377;2 Lakh Lump Sum in Year 2</strong></td>
+              <td>~&#8377;46.2 lakh</td>
+              <td>~2 years</td>
+            </tr>
+            <tr>
+              <td><strong>&#8377;2 Lakh Lump Sum in Year 15</strong></td>
+              <td>~&#8377;53.0 lakh</td>
+              <td>~5 months</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>Notice the last two rows. The exact same &#8377;2 lakh saves you nearly eight times more money in Year 2 than it does in Year 15. Early prepayments do the heavy lifting because they stop interest from compounding over the remaining decade.</p>
+
+      <h2>Practical Prepayment Habits That Won't Stress Your Budget</h2>
+
+      <p>Prepaying a mortgage is great, but you should not leave yourself broke trying to do it. A few simple ground rules keep things balanced:</p>
+
+      <ul>
+        <li><strong>Protect your emergency fund first.</strong> Never empty your savings account to prepay a home loan. Keep at least six months of living expenses untouched.</li>
+        <li><strong>Use irregular income.</strong> Annual bonuses, tax refunds, or matured fixed deposits are the easiest money to throw at your principal because your daily budget never depended on them.</li>
+        <li><strong>Check your interest rate type.</strong> Under RBI guidelines, banks cannot charge prepayment penalties on floating-rate home loans for individual borrowers. If you are on a fixed-rate loan, check your loan agreement for lock-in periods or fees before transferring money.</li>
+        <li><strong>Step up your EMI with your salary.</strong> If you get a 7% or 8% raise each year, increasing your monthly EMI by just 5% quietly cuts a 20-year loan down to around 12 or 13 years.</li>
+      </ul>
+
+      <section class="cta-box">
+        <h2>Run Your Own Numbers First</h2>
+        <p>Before you call your bank or transfer a lump sum, test a few scenarios to see what actually fits your wallet. You can try out different lump-sum amounts, yearly extra EMIs, and interest rate changes using the free <a href="https://homepaymentcalculator.blogspot.com">Home Payment Calculator</a>.</p>
+        <p>Plug in your current loan balance, remaining tenure, and interest rate, then test what happens if you add just one extra payment a year. Seeing the exact interest saved on paper makes it much easier to stick to a payoff plan.</p>
+        <a class="cta-button" href="https://homepaymentcalculator.blogspot.com">Try the Home Loan Prepayment Calculator</a>
+      </section>
+    </article>
+  </main>
+
+  <footer>
+    <p>Estimation figures shown above are for illustrative purposes. Actual savings depend on your lender's interest calculation method and rate revisions.</p>
+  </footer>
+</body>
+</html>
