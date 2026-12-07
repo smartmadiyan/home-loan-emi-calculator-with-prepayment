@@ -51,7 +51,7 @@ When you make a **part-prepayment**, 100% of that amount is deducted directly fr
 * **Hosting:** GitHub Pages & Blogger ([homepaymentcalculator.blogspot.com](https://homepaymentcalculator.blogspot.com))
 * **SEO:** Structured JSON-LD Schema (`Article` / `WebApplication`), Open Graph metadata
 
----
+--- 
 
 ## 💻 Run Locally
 
