@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://smartmadiyan.github.io/home-loan-emi-calculator-with-prepayment/sitemap.xml
