@@ -1,11 +1,9 @@
-
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
-  <url>
-    <loc>https://smartmadiyan.github.io/home-loan-emi-calculator-with-prepayment/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
-  </url>
-
+  <url><loc>https://smartmadiyan.github.io/home-loan-emi-calculator-with-prepayment/</loc></url>
+  <url><loc>https://smartmadiyan.github.io/home-loan-emi-calculator-with-prepayment/about.html</loc></url>
+  <url><loc>https://smartmadiyan.github.io/home-loan-emi-calculator-with-prepayment/privacy-policy.html</loc></url>
+  <url><loc>https://smartmadiyan.github.io/home-loan-emi-calculator-with-prepayment/disclaimer.html</loc></url>
+  <url><loc>https://smartmadiyan.github.io/home-loan-emi-calculator-with-prepayment/terms.html</loc></url>
+  <url><loc>https://smartmadiyan.github.io/home-loan-emi-calculator-with-prepayment/contact.html</loc></url>
 </urlset>
